@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/8586ee0366.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css"> 
+    <!--body font-->
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@200..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>Portfolio</title>
+</head>
+<body>
+   <style>
+    body {
+        font-family: 'Assistant', sans-serif;
+    }
+   </style>
+    <div class="topnav">
+        <div class="effect"></div>
+        <div class="shine"></div>
+        <div class="tint"></div>
+        <div class="text">
+             <div class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                
+                <button
+                  type="button"
+                  data-theme-toggle
+                  aria-label="Change to light theme"
+                ><i class="fa-solid fa-moon"></i> </button>
+            </div>
+        </div>
+           
+    </div>
+
+    <section class="Home" id="home">
+        <div class="image">
+          <img src="uploads/me.jpg"/>
+        </div>
+        <h1 style="font-family: 'Rubik', sans-serif; font-weight: 500;">Eljay </h1>
+        <h2 style="font-family: 'Rubik', sans-serif; font-weight: 500;">Cabactulan</h2>
+    </section>
+
+    <section class="About" id="about">
+        <h1 style="font-family: 'Rubik', sans-serif; font-weight: 500;">About Me</h1>
+        
+        <div class="card">
+          <div class="effect"></div>
+          <div class="shine"></div>
+          <div class="tint"></div>  
+          <blockquote contenteditable="true">
+            <p>Hello! I'm Eljay Cabactulan, a passionate programmer that loves to create <b>AI-powered Automated Systems</b>. 
+              I love designing workflows and building systems that help businesses and organizations grow more. 
+              I value adaptability and enjoy learning new tools to improve my skills. 
+            </p>
+          </blockquote>
+        </div>
+    </section>
+
+    <section class="Skills" id="skills">
+        <h1 style="font-family: 'Rubik', sans-serif; font-weight: 500;">Skills</h1>
+        
+        <div class="content">
+            <div class="card">
+              <div class="effect"></div>
+              <div class="shine"></div>
+              <div class="tint"></div>
+              <i data-lucide="workflow"></i>  
+              <div class="inner">
+                <h2>Workflow Orchestration</h2> 
+                 <h3>Design and Implementation</h3> 
+                 <p>Creating wireframes for systems and building the workflow in iPaaS tools.</p> 
+              </div>
+                 
+            </div>
+            <div class="card tools-card">
+              <div class="effect"></div>
+              <div class="shine"></div>
+              <div class="tint"></div>
+              <div class="inner">
+                <div class="tool-cloud">
+                  <img src="uploads/tools/airtable.jpg" alt="Airtable logo">
+                  <img src="uploads/tools/calendly.jpg" alt="Calendly logo">
+                  <img src="uploads/tools/google.jpg" alt="Google logo">
+                  <img src="uploads/tools/make.jpg" alt="Make logo">
+                  <img src="uploads/tools/n8n.jpg" alt="n8n logo">
+                  <img src="uploads/tools/pinecone.png" alt="Pinecone logo">
+                </div>
+              </div>
+            </div>
+            <div class="card">
+              <div class="effect"></div>
+              <div class="shine"></div>
+              <div class="tint"></div>
+              <i data-lucide="brain"></i>
+              <div class="inner">
+                <h2>AI Implementation</h2>
+               <h3>LLM Integration</h3>
+               <p>Connecting models into automated pipelines. Building systems that query vector databases (RAG). 
+                Incorporating autonomous agents wherein the AI decides which tools to use. </p>
+              </div>
+               
+            </div>
+        </div>
+    </section>
+    <section class="Projects" id="projects">
+      <h1 style="font-family: 'Rubik', sans-serif; font-weight: 500;">Projects</h1>
+      <div class="projects-carousel">
+        <button class="projects-nav projects-prev" type="button" data-projects-prev aria-label="Previous project">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <div class="card projects-card">
+          <div class="effect"></div>
+          <div class="shine"></div>
+          <div class="tint"></div>
+          <div class="projects-track" data-projects-track>
+            <article class="project-card">
+              <div class="project-image">
+                <a class="project-image-link" href="#project-popup-1" aria-label="Open AI-Powered Customer Support image">
+                  <img src="uploads/auto/cs.png" alt="AI-Powered Customer Support preview">
+                </a>
+                <a class="project-open-hint" href="#project-popup-1" aria-label="Open AI-Powered Customer Support image">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-left-icon lucide-arrow-up-left"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg>
+                </a>
+              </div>
+              <h2>AI-Powered Customer Support</h2>
+              <p>Built to handle high-volume support inquiries, this n8n automation uses an AI agent connected to a Pinecone vector database to provide context-aware service. The system classifies incoming Gmail inquiries, retrieves the necessary company data via RAG (Retrieval-Augmented Generation), and drafts a precise, human-like response. This ensures that customers receive accurate, documented-backed help instantly without manual intervention.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-image">
+                <a class="project-image-link" href="#project-popup-2" aria-label="Open Automated Invoice Processing &amp; Data Entry image">
+                  <img src="uploads/auto/invoice.png" alt="Automated Invoice Processing &amp; Data Entry preview">
+                </a>
+                <a class="project-open-hint" href="#project-popup-2" aria-label="Open Automated Invoice Processing &amp; Data Entry image">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-left-icon lucide-arrow-up-left"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg>
+                </a>
+              </div>
+              <h2>Automated Invoice Processing &amp; Data Entry</h2>
+              <p>Designed to automate back-office operations, this pipeline monitors Google Drive for new invoices and uses AI to "read" and extract unstructured data from PDF files. Once the relevant financial information is identified and structured, it is automatically logged into a Google Sheet and a confirmation message is sent via Gmail. This removes the risk of human error and ensures that financial records are updated the moment a document is received.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-image">
+                <a class="project-image-link" href="#project-popup-3" aria-label="Open Multi-Stage Lead Qualification &amp; Contract Automation image">
+                  <img src="uploads/auto/leadquali.png" alt="Multi-Stage Lead Qualification &amp; Contract Automation preview">
+                </a>
+                <a class="project-open-hint" href="#project-popup-3" aria-label="Open Multi-Stage Lead Qualification &amp; Contract Automation image">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-left-icon lucide-arrow-up-left"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg>
+                </a>
+              </div>
+              <h2>Multi-Stage Lead Qualification &amp; Contract Automation</h2>
+              <p>This workflow streamlines the entire sales cycle by automatically qualifying leads from Airtable using AI. Once a lead is vetted, the system intelligently routes the data to notify the team via Slack and Gmail, while simultaneously generating a custom contract through PandaDoc. By handling the administrative "heavy lifting," this automation allows sales teams to focus purely on closing deals rather than moving data between apps.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-image">
+                <a class="project-image-link" href="#project-popup-4" aria-label="Open AI Lead Research &amp; Enrichment Agent image">
+                  <img src="uploads/auto/linkedin.png" alt="Autonomous LinkedIn Content Research &amp; Creation preview">
+                </a>
+                <a class="project-open-hint" href="#project-popup-4" aria-label="Open Autonomous LinkedIn Content Research &amp; Creation image">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-left-icon lucide-arrow-up-left"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg>
+                </a>
+              </div>
+              <h2>Autonomous LinkedIn Content Research &amp; Creation</h2>
+              <p>This "Content Engine" transforms simple ideas into research-backed social media posts. The workflow pulls a topic from Google Sheets and uses the Tavily API to perform real-time web research, ensuring the content is grounded in current trends and data. An AI Agent then synthesizes these findings into a formatted LinkedIn post, saving the final draft back to the spreadsheet for review. This effectively automates the entire research and copywriting process.</p>
+            </article>
+            <article class="project-card">
+              <div class="project-image">
+                <a class="project-image-link" href="#project-popup-5" aria-label="Open Contextual RAG Chatbot Architecture image">
+                  <img src="uploads/auto/ragandchat.png" alt="Contextual RAG Chatbot Architecture preview">
+                </a>
+                <a class="project-open-hint" href="#project-popup-5" aria-label="Open Contextual RAG Chatbot Architecture image">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up-left-icon lucide-arrow-up-left"><path d="M7 17V7h10"/><path d="M17 17 7 7"/></svg>
+                </a>
+              </div>
+              <h2>Contextual RAG Chatbot Architecture</h2>
+              <p>This architecture focuses on creating a "source of truth" chatbot that prevents AI hallucinations by grounding every response in specific company data. By integrating OpenAI with a Pinecone vector store, the system can retrieve and process internal documents in real-time. The result is a chat interface that provides highly accurate, document-backed answers to complex user queries, making it an ideal solution for internal wikis or technical support.</p>
+            </article>
+          </div>
+        </div>
+        <button class="projects-nav projects-next" type="button" data-projects-next aria-label="Next project">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="project-popups">
+        <article class="project-popup" id="project-popup-1">
+          <a class="project-popup-backdrop" href="#projects" aria-label="Close popup"></a>
+          <div class="project-popup-panel">
+            <a class="project-popup-close" href="#projects" aria-label="Close popup">×</a>
+            <img src="uploads/auto/cs.png" alt="AI-Powered Customer Support preview">
+          </div>
+        </article>
+
+        <article class="project-popup" id="project-popup-2">
+          <a class="project-popup-backdrop" href="#projects" aria-label="Close popup"></a>
+          <div class="project-popup-panel">
+            <a class="project-popup-close" href="#projects" aria-label="Close popup">×</a>
+            <img src="uploads/auto/invoice.png" alt="Automated Invoice Processing &amp; Data Entry preview">
+          </div>
+        </article>
+
+        <article class="project-popup" id="project-popup-3">
+          <a class="project-popup-backdrop" href="#projects" aria-label="Close popup"></a>
+          <div class="project-popup-panel">
+            <a class="project-popup-close" href="#projects" aria-label="Close popup">×</a>
+            <img src="uploads/auto/leadquali.png" alt="Multi-Stage Lead Qualification &amp; Contract Automation preview">
+          </div>
+        </article>
+
+        <article class="project-popup" id="project-popup-4">
+          <a class="project-popup-backdrop" href="#projects" aria-label="Close popup"></a>
+          <div class="project-popup-panel">
+            <a class="project-popup-close" href="#projects" aria-label="Close popup">×</a>
+            <img src="uploads/auto/linkedin.png" alt="AI Lead Research &amp; Enrichment Agent preview">
+          </div>
+        </article>
+
+        <article class="project-popup" id="project-popup-5">
+          <a class="project-popup-backdrop" href="#projects" aria-label="Close popup"></a>
+          <div class="project-popup-panel">
+            <a class="project-popup-close" href="#projects" aria-label="Close popup">×</a>
+            <img src="uploads/auto/ragandchat.png" alt="Contextual RAG Chatbot Architecture preview">
+          </div>
+        </article>
+      </div>
+      
+    </section>
+    <section class="Contact" id="contact">
+        <h1 style="font-family: 'Rubik', sans-serif; font-weight: 500;">Contact Me</h1>
+        <div class="card">
+          <div class="effect"></div>
+          <div class="shine"></div>
+          <div class="tint"></div>
+            <div class="inner">
+                <div class="contact-meta">
+                  <p><i class="fa-solid fa-envelope"></i>eljaymcabactulan@gmail.com</p>
+                  <p><i class="fa-solid fa-phone"></i>+63 9777895619</p>
+                  <div class="socials">
+                      <a href="https://www.facebook.com/eljay1030/"><i class="fa-brands fa-facebook"></i></a>
+                      <a href="https://www.instagram.com/ari_ughna/"><i class="fa-brands fa-instagram"></i></a>
+                  </div>
+                </div>
+                <div class="tally-embed">
+                  <iframe
+                    src="https://tally.so/embed/44v9X5?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+                    loading="lazy"
+                    width="100%"
+                    height="360"
+                    frameborder="0"
+                    marginheight="0"
+                    marginwidth="0"
+                    title="Contact form"
+                  ></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <svg style="display: none">
+      <filter
+        id="glass-distortion"
+        x="0%"
+        y="0%"
+        width="100%"
+        height="100%"
+        filterUnits="objectBoundingBox"
+      >
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.01 0.01"
+          numOctaves="1"
+          seed="5"
+          result="turbulence"
+        />
+        <!-- Seeds: 14, 17,  -->
+
+        <feComponentTransfer in="turbulence" result="mapped">
+          <feFuncR type="gamma" amplitude="1" exponent="10" offset="0.5" />
+          <feFuncG type="gamma" amplitude="0" exponent="1" offset="0" />
+          <feFuncB type="gamma" amplitude="0" exponent="1" offset="0.5" />
+        </feComponentTransfer>
+
+        <feGaussianBlur in="turbulence" stdDeviation="3" result="softMap" />
+
+        <feSpecularLighting
+          in="softMap"
+          surfaceScale="5"
+          specularConstant="1"
+          specularExponent="100"
+          lighting-color="white"
+          result="specLight"
+        >
+          <fePointLight x="-200" y="-200" z="300" />
+        </feSpecularLighting>
+
+        <feComposite
+          in="specLight"
+          operator="arithmetic"
+          k1="0"
+          k2="1"
+          k3="1"
+          k4="0"
+          result="litImage"
+        />
+
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="softMap"
+          scale="150"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+    </svg>
+    <script src="script.js"></script>
+    
+</body>
+</html>
